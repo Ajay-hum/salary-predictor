@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Salary Predictor</title>
+</head>
+<body>
+    <h1>Salary Prediction App</h1>
+    <form method="POST" action="/predict">
+        <label>Age</label>
+        <input type="number" name="age" required>
+        <label>Years Experience</label>
+        <input type="number" name="years_experience" required>
+        <label>City Index (encoded)</label>
+        <input type="number" name="city" required>
+        <button type="submit">Predict</button>
+    </form>
+    {% if prediction_text %}
+    <h2>{{ prediction_text }}</h2>
+    {% endif %}
+</body>
+</html>
